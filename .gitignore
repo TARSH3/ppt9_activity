@@ -1,0 +1,12 @@
+# Jupyter
+.ipynb_checkpoints/
+*.pyc
+__pycache__/
+
+# Generated chart exports
+region_chart.png
+region_chart.jpg
+
+# OS
+.DS_Store
+Thumbs.db
